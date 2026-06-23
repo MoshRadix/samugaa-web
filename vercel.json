@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "name": "samugaa-backend",
+  "buildCommand": "npx prisma generate && next build",
+  "framework": "nextjs",
+  "regions": ["sin1"],
+  "env": {
+    "DATABASE_URL": "@samugaa_database_url",
+    "DIRECT_URL": "@samugaa_direct_url",
+    "JWT_SECRET": "@samugaa_jwt_secret",
+    "CORS_ORIGIN": "@samugaa_cors_origin"
+  },
+  "functions": {
+    "app/api/**/*.ts": {
+      "maxDuration": 10
+    }
+  }
+}
